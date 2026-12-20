@@ -6,18 +6,17 @@
     "slug": "混沌分裂者中文分部",
     "status": "up",
     "uptime": "99.73%",
-    "uptimeDay": "99.22%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.73%",
     "time": 375,
-    "timeDay": 415,
+    "timeDay": 347,
     "timeWeek": 468,
     "timeMonth": 391,
     "timeYear": 375,
     "dailyMinutesDown": {
-      "2026-08-31": 787,
-      "2026-12-20": 11
+      "2026-08-31": 787
     }
   },
   {
@@ -27,12 +26,12 @@
     "slug": "混沌中文沙盒站",
     "status": "up",
     "uptime": "99.67%",
-    "uptimeDay": "99.55%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.67%",
     "time": 291,
-    "timeDay": 397,
+    "timeDay": 403,
     "timeWeek": 374,
     "timeMonth": 300,
     "timeYear": 291,
@@ -41,8 +40,7 @@
       "2026-09-30": 113,
       "2026-09-29": 18,
       "2026-10-18": 28,
-      "2026-11-05": 30,
-      "2026-12-20": 6
+      "2026-11-05": 30
     }
   },
   {
@@ -52,18 +50,17 @@
     "slug": "阿尔法指挥部",
     "status": "up",
     "uptime": "99.74%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.74%",
     "time": 246,
-    "timeDay": 366,
+    "timeDay": 339,
     "timeWeek": 363,
     "timeMonth": 298,
     "timeYear": 246,
     "dailyMinutesDown": {
-      "2026-08-31": 777,
-      "2026-12-20": 2
+      "2026-08-31": 777
     }
   },
   {
