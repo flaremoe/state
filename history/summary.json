@@ -4,19 +4,20 @@
     "url": "http://ci-cn-wiki.wikidot.com",
     "icon": "https://icons.duckduckgo.com/ip3/ci-cn-wiki.wikidot.com.ico",
     "slug": "混沌分裂者中文分部",
-    "status": "up",
+    "status": "down",
     "uptime": "99.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.29%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.73%",
     "time": 375,
     "timeDay": 483,
-    "timeWeek": 480,
-    "timeMonth": 397,
+    "timeWeek": 485,
+    "timeMonth": 393,
     "timeYear": 375,
     "dailyMinutesDown": {
-      "2026-08-31": 787
+      "2026-08-31": 787,
+      "2026-12-20": 10
     }
   },
   {
@@ -24,23 +25,24 @@
     "url": "http://cicnsandbox.wikidot.com",
     "icon": "https://icons.duckduckgo.com/ip3/cicnsandbox.wikidot.com.ico",
     "slug": "混沌中文沙盒站",
-    "status": "up",
+    "status": "down",
     "uptime": "99.67%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.67%",
     "time": 291,
     "timeDay": 391,
-    "timeWeek": 365,
-    "timeMonth": 299,
+    "timeWeek": 370,
+    "timeMonth": 297,
     "timeYear": 291,
     "dailyMinutesDown": {
       "2026-08-31": 782,
       "2026-09-30": 113,
       "2026-09-29": 18,
       "2026-10-18": 28,
-      "2026-11-05": 30
+      "2026-11-05": 30,
+      "2026-12-20": 5
     }
   },
   {
@@ -48,19 +50,20 @@
     "url": "http://alpha-cn.wikidot.com",
     "icon": "https://icons.duckduckgo.com/ip3/alpha-cn.wikidot.com.ico",
     "slug": "阿尔法指挥部",
-    "status": "up",
+    "status": "down",
     "uptime": "99.74%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.74%",
     "time": 245,
     "timeDay": 392,
-    "timeWeek": 356,
-    "timeMonth": 302,
+    "timeWeek": 366,
+    "timeMonth": 297,
     "timeYear": 245,
     "dailyMinutesDown": {
-      "2026-08-31": 777
+      "2026-08-31": 777,
+      "2026-12-20": 0
     }
   },
   {
